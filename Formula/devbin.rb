@@ -6,12 +6,12 @@
 #   commit    95e7e92e763f2c8978a3391ff2e3b22e8f3dcc3d
 class Devbin < Formula
   desc "Dev launcher framework that projects vendor as bin/devbin"
-  homepage "https://github.com/matthewsinclair/devbin"
+  homepage "https://github.com/builtwith-intent/devbin"
   # HTTPS, THE PUBLIC REPOSITORY. devbin is developed in a public repository,
   # so brew fetches it with no credential, and the formula installs for anyone.
   # The tag below names the release commit there, and render reads the revision
   # from that tag in the checkout that cut it.
-  url "https://github.com/matthewsinclair/devbin.git",
+  url "https://github.com/builtwith-intent/devbin.git",
       tag:      "v0.1.41",
       revision: "95e7e92e763f2c8978a3391ff2e3b22e8f3dcc3d"
   license "MIT"
